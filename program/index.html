@@ -18,9 +18,26 @@
             text-align: left;
         }
         .program-subtitle {
-            margin-top: -10px;
+            margin-top: -8px;
             margin-bottom: 25px;
+            font-size: 1.5em;
+            font-weight: bold;
             font-style: italic;
+            color: #1b4f72;
+        }
+        .opening-heading {
+            display: inline-block;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #0e6251;
+            margin-bottom: 6px;
+        }
+        .opening-list {
+            margin: 4px 0 0 20px;
+            padding: 0;
+        }
+        .opening-list li {
+            margin-bottom: 4px;
         }
         .day-heading {
             margin-top: 35px;
@@ -46,6 +63,27 @@
         table.program tr.break-row td {
             background-color: #fafafa;
             font-style: italic;
+        }
+        .invited-highlight {
+            background-color: #fef5e7;
+            border-left: 4px solid #d68910;
+        }
+        .special-highlight {
+            background-color: #ebf5fb;
+            border-left: 4px solid #2471a3;
+        }
+        .badge-invited {
+            font-weight: bold;
+            color: #9c640c;
+        }
+        .special-list {
+            margin: 4px 0 0 20px;
+            padding: 0;
+            color: #154360;
+            font-weight: bold;
+        }
+        .special-list li {
+            margin-bottom: 4px;
         }
         .time-col {
             width: 150px;
@@ -114,54 +152,56 @@
             <tr>
                 <td class="time-col">09:00 - 09:45</td>
                 <td>
-                    Opening speeches (5 min each):<br>
-                    Prof. Minoson Rakotomalala (Founder of the Astronomy Program at the University of Antananarivo-UoA)<br>
-                    Dean of Science<br>
-                    Vice-president responsible for research at the UoA<br>
-                    President of the UoA<br>
-                    Minister/Representative of higher education and scientific research
+                    <span class="opening-heading">Opening speeches (5 min each):</span>
+                    <ul class="opening-list">
+                        <li>Prof. Minoson Rakotomalala (Founder of the Astronomy Program at the University of Antananarivo-UoA, In-person)</li>
+                        <li>Dean of Science (In-person)</li>
+                        <li>Vice-president responsible for research at the UoA (In-person)</li>
+                        <li>President of the UoA (In-person)</li>
+                        <li>Minister/Representative of higher education and scientific research (In-person)</li>
+                    </ul>
                 </td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">09:45 – 10:20<br>(35’)</td>
                 <td>
-                    Prof. Melvin Hoare (University of Leeds, Keynote Speaker, in-Person)
+                    <span class="badge-invited">Prof. Melvin Hoare (University of Leeds, Keynote Speaker, In-person)</span>
                     <span class="talk-title">Title: The Development in Africa with Radio Astronomy (DARA) Project</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">10:20 – 10:35<br>(15’)</td>
                 <td>
-                    Dr Zara Randriamanakoto (SAAO/UoA, in-person)
+                    Dr Zara Randriamanakoto (SAAO/UoA, In-person)
                     <span class="talk-title">Title: Malagasy Astronomical Society: A decade of building an astronomy community from vision to action</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">10:35 – 10:50<br>(15’)</td>
                 <td>
-                    Prof. Solohery Randriamampandry (UoA, in-person)
+                    Prof. Solohery Randriamampandry (UoA, In-person)
                     <span class="talk-title">Title: Astronomy and Space Science at the University of Antananarivo</span>
                 </td>
             </tr>
             <tr class="break-row">
                 <td class="time-col">10:50 - 11:50</td>
-                <td>Visit Exhibition Stand + Light Cocktail (~1h)</td>
+                <td>Visit Exhibition Stand + Tea and Coffee Break (~1h)</td>
             </tr>
 
             <tr class="session-row">
                 <td colspan="2">2nd Session (Science &amp; HCD): Chair Dr Toky Randriamampandry</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">11:50 - 12:20<br>(25’+5’)</td>
                 <td>
-                    Prof. James Chibueze (UNISA, virtual)
+                    <span class="badge-invited">Prof. James Chibueze (UNISA, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: MeerKAT’s view of the physics of jet morphologies</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">12:20 - 12:35<br>(12’+3’)</td>
                 <td>
-                    Miss Tombo Fitahiana Rarivoarinoro (UCT, virtual)
+                    Miss Tombo Fitahiana Rarivoarinoro (UCT, In-person)
                     <span class="talk-title">Title: Systematic search and characterisation of the restarted radio galaxies in the XMM-LSS field</span>
                 </td>
             </tr>
@@ -180,10 +220,10 @@
             <tr class="session-row">
                 <td colspan="2">3rd Session (Outreach): Chair Dr Zara Randriamanakoto</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">13:50 - 14:20<br>(25’+5’)</td>
                 <td>
-                    Dr. Eduardo Penteado E&amp;O (Virtual)
+                    <span class="badge-invited">Dr. Eduardo Penteado (IAU OAE, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: The IAU Office of Astronomy for Education: Promoting Astronomy Education Worldwide</span>
                 </td>
             </tr>
@@ -224,24 +264,24 @@
                 <td>
                     <strong>Flash Talks (3 mins each): Chair Dr Toky Randriamampandry</strong>
                     <ul class="flash-list">
-                        <li>Mr Joharisoa Fenohery RAKOTOARISON<br>Title: Probing the Dark Sector with Fast Radio Bursts, Supernovae, and DESI BAO: A Deep Learning Approach</li>
-                        <li>Mr. Jean Olivier RANDRIANANTENAINA<br>Title: Radio and Optical Properties of Luminous Compact Blue Galaxies in the COSMOS Field</li>
-                        <li>Miss Niriantsoa Francia RAHERINIAINA<br>Title: Blue but Gas-Poor? A census and characterisation of HI non-detections in the Fornax Cluster</li>
-                        <li>Miss Marie Avotra Randriambololona<br>Title: Mapping Star-Forming Galaxies in Cluster, Filament, and Field Environments with MIGHTEE-COSMOS</li>
-                        <li>Mr Fety Rakotondrabe<br>Title: Probing the primordial non-Gaussianity of the universe using the squeezed-limit HI-ISW cross-bispectrum with HIRAX and Planck surveys.</li>
-                        <li>Mr Lanjafitahiana Ny Ifaliana RASOLOFO<br>Title: Environmental Dependence of the Far-Infrared–Radio Correlation in Star-Forming Galaxies Using COSMOS2025 and MeerKAT/MIGHTEE</li>
-                        <li>Mr Kevin Ramasindranto<br>Title: Sirius: Unveiling the Secrets of the Brightest Star in the Night Sky</li>
-                        <li>Mr Mbolatiavina Laurent RABENJA<br>Title: Star Formation Quenching and Star Formation Main Sequence along Cosmic Web Filaments</li>
-                        <li>Mr Mioty Finoana Jessy RANOARIMANANA<br>Title: Multi-Wavelength Star Formation Rate Calibration and Environmental Dependencies in COSMOS2025 Galaxies Using MeerKAT/MIGHTEE</li>
-                        <li>Miss Arnaulvine Françoise Herinarivo<br>Title: A systematic benchmark of frequency-search algorithms for ground- and space-based light curves</li>
-                        <li>Feno ANDRIATSILAVINA<br>Title: Modelling the Optical Photopolarimetric Emission of the AR Scorpii White Dwarf Pulsar Using the Striped Wind Model</li>
-                        <li>Nilaina Hirasoa RAHARINAMPIONINA<br>Title: Outer Rotation Curve Shapes of Simulated Galaxies from SIMBA</li>
+                        <li>Mr Joharisoa Fenohery RAKOTOARISON (In-person)<br>Title: Probing the Dark Sector with Fast Radio Bursts, Supernovae, and DESI BAO: A Deep Learning Approach</li>
+                        <li>Mr. Jean Olivier RANDRIANANTENAINA (In-person)<br>Title: Radio and Optical Properties of Luminous Compact Blue Galaxies in the COSMOS Field</li>
+                        <li>Miss Niriantsoa Francia RAHERINIAINA (In-person)<br>Title: Blue but Gas-Poor? A census and characterisation of HI non-detections in the Fornax Cluster</li>
+                        <li>Miss Marie Avotra Randriambololona (In-person)<br>Title: Mapping Star-Forming Galaxies in Cluster, Filament, and Field Environments with MIGHTEE-COSMOS</li>
+                        <li>Mr Fety Rakotondrabe (In-person)<br>Title: Probing the primordial non-Gaussianity of the universe using the squeezed-limit HI-ISW cross-bispectrum with HIRAX and Planck surveys.</li>
+                        <li>Mr Lanjafitahiana Ny Ifaliana RASOLOFO (In-person)<br>Title: Environmental Dependence of the Far-Infrared–Radio Correlation in Star-Forming Galaxies Using COSMOS2025 and MeerKAT/MIGHTEE</li>
+                        <li>Mr Kevin Ramasindranto (In-person)<br>Title: Sirius: Unveiling the Secrets of the Brightest Star in the Night Sky</li>
+                        <li>Mr Mbolatiavina Laurent RABENJA (In-person)<br>Title: Star Formation Quenching and Star Formation Main Sequence along Cosmic Web Filaments</li>
+                        <li>Mr Mioty Finoana Jessy RANOARIMANANA (In-person)<br>Title: Multi-Wavelength Star Formation Rate Calibration and Environmental Dependencies in COSMOS2025 Galaxies Using MeerKAT/MIGHTEE</li>
+                        <li>Miss Arnaulvine Françoise Herinarivo (In-person)<br>Title: A systematic benchmark of frequency-search algorithms for ground- and space-based light curves</li>
+                        <li>Feno ANDRIATSILAVINA (In-person)<br>Title: Modelling the Optical Photopolarimetric Emission of the AR Scorpii White Dwarf Pulsar Using the Striped Wind Model</li>
+                        <li>Nilaina Hirasoa RAHARINAMPIONINA (Virtual)<br>Title: Outer Rotation Curve Shapes of Simulated Galaxies from SIMBA</li>
                     </ul>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">16:30 -</td>
-                <td>Leave venue to visit TART</td>
+                <td>Leave venue to visit TART (In-person)</td>
             </tr>
         </table>
 
@@ -251,17 +291,17 @@
             <tr class="session-row">
                 <td colspan="2">4th Session (Science): Chair Dr Princy Ranaivomana</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">08.00 - 08:30<br>(25’+5’)</td>
                 <td>
-                    Dr Jacinta Delhaize, (UCT,virtual)
+                    <span class="badge-invited">Dr Jacinta Delhaize (UCT, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: TBC</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">08:30 - 08:45<br>(12’+3’)</td>
                 <td>
-                    Miss Francia Razafimanjato (UNISA, virtual)
+                    Miss Francia Razafimanjato (UNISA, In-person)
                     <span class="talk-title">Title: Unveiling an omega-shaped wide-angle tail radio galaxy with MeerKAT</span>
                 </td>
             </tr>
@@ -289,14 +329,14 @@
             <tr>
                 <td class="time-col">09:30 - 09:45<br>(12’+3’)</td>
                 <td>
-                    Miss Avotra Rasolomamonjy / KARG student interns (UoA, in-person)
+                    Miss Avotra Rasolomamonjy / KARG student interns (UoA, In-person)
                     <span class="talk-title">Title: The nature of diffuse and extended radio sources in the MeerKAT Absorption Line Survey</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">09:45 - 10:00<br>(12’+3’)</td>
                 <td>
-                    Dr Zara Randriamanakoto (SAAO, in-person)
+                    Dr Zara Randriamanakoto (SAAO, In-person)
                     <span class="talk-title">Title: Multiwavelength views of star-forming regions and extended radio galaxies: extragalactic discoveries at KARG</span>
                 </td>
             </tr>
@@ -308,10 +348,10 @@
             <tr class="session-row">
                 <td colspan="2">5th Session (Outreach &amp; Edu): Chair Mr Andoniaina Rajaonarivelo</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">10:15 - 10:45<br>(25’+5’)</td>
                 <td>
-                    Prof Sylvain Bouley (Virtual)
+                    <span class="badge-invited">Prof Sylvain Bouley (GEOPS, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: Madagascar Under the Stars: 5 Years Already</span>
                 </td>
             </tr>
@@ -340,10 +380,10 @@
             <tr class="session-row">
                 <td colspan="2">6th Session (Science): Chair Prof Solohery Randriamampandry</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">11:30 - 12:00<br>(25’+5’)</td>
                 <td>
-                    Dr Ianjamasimanana Roger (IAA-CSIC, virtual)
+                    <span class="badge-invited">Dr Ianjamasimanana Roger (IAA-CSIC, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: TBC</span>
                 </td>
             </tr>
@@ -357,7 +397,7 @@
             <tr>
                 <td class="time-col">12:15 - 12:30<br>(12’+3’)</td>
                 <td>
-                    Mr. Notahiana Ranaivoharimina (UCT, virtual)
+                    Mr. Notahiana Ranaivoharimina (UCT, Virtual)
                     <span class="talk-title">Title: A morphological and kinematic study of HI disc thickness and non-thermal support of low and intermediate mass galaxies</span>
                 </td>
             </tr>
@@ -369,10 +409,10 @@
             <tr class="session-row">
                 <td colspan="2">7th Session (Science): Chair Dr Toky Randriamampandry</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">13:30 - 14:00<br>(12’+3’)</td>
                 <td>
-                    Dr Mirjana Povic (IAC Spain, virtual)
+                    <span class="badge-invited">Dr Mirjana Povic (IAC Spain, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: TBC</span>
                 </td>
             </tr>
@@ -400,7 +440,7 @@
             <tr>
                 <td class="time-col">14:45 - 15:00<br>(12’+3’)</td>
                 <td>
-                    Mr Rina RANARISON / KARG student interns (UoA, in-person)
+                    Mr Rina RANARISON / KARG student interns (UoA, In-person)
                     <span class="talk-title">Title: Decoding the unusual star formation activity of Arp 261</span>
                 </td>
             </tr>
@@ -410,7 +450,7 @@
             </tr>
             <tr>
                 <td class="time-col">15:15 - 17:00</td>
-                <td>Outreach &amp; Edu Discussion</td>
+                <td>Outreach &amp; Edu Discussion (In-person)</td>
             </tr>
         </table>
 
@@ -420,10 +460,10 @@
             <tr class="session-row">
                 <td colspan="2">8th Session (Outreach): Chair Dr Zara Randriamanakoto</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">08:00 - 08:30<br>(25’+5’)</td>
                 <td>
-                    Mr Andoniaina Rajaonarivelo (Observatoire de Besely, in-person)
+                    <span class="badge-invited">Mr Andoniaina Rajaonarivelo (Observatoire de Besely, Invited speaker, In-person)</span>
                     <span class="talk-title">Title: Protecting the Night Sky: Teaching Lower Secondary Students About Sustainable Development Through Astronomy and Space Debris</span>
                 </td>
             </tr>
@@ -437,7 +477,7 @@
             <tr>
                 <td class="time-col">08:45 - 09:00<br>(12’+3’)</td>
                 <td>
-                    Mr Romaric Sedramampisaina (UoA/Soa Finatsa, in-person)
+                    Mr Romaric Sedramampisaina (UoA/Soa Finatsa, In-person)
                     <span class="talk-title">Title: SSOFIA – Sciences Soa Fianatsa: Promoting science and astronomy for everyone</span>
                 </td>
             </tr>
@@ -455,21 +495,21 @@
             <tr>
                 <td class="time-col">09.15 - 09:30<br>(12’+3’)</td>
                 <td>
-                    Dr Liantsoa Randrianjanahary (UKZN, in person)
+                    Dr Liantsoa Randrianjanahary (UKZN, In-person)
                     <span class="talk-title">Title: Probing f_NL with the HI-Cosmic Shear Cross-Bispectrum</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">09.30 - 09:45<br>(12’+3’)</td>
                 <td>
-                    Dr Shambel Sahlu (North-West University, virtual)
+                    Dr Shambel Sahlu (North-West University, Virtual)
                     <span class="talk-title">Title: Conformally Coupled Scalar-Field Dark Energy: Cosmological Dynamics with Early- and Late-Measurements</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">09.45 - 10:00<br>(12’+3’)</td>
                 <td>
-                    Mr Lazaridis Razafimandimby (in-person)
+                    Mr Lazaridis Razafimandimby (In-person)
                     <span class="talk-title">Title: Probing Dark Energy with 3×2-Point Statistics: Synergies Between HIRAX and LSST</span>
                 </td>
             </tr>
@@ -481,69 +521,71 @@
             <tr class="session-row">
                 <td colspan="2">9th Session continues (Science): Dr Fidy Ramamonjisoa</td>
             </tr>
-            <tr>
+            <tr class="invited-highlight">
                 <td class="time-col">10:15 - 10:45<br>(25’+5’)</td>
                 <td>
-                    Dr Miora Andriantsaralaza (Chalmers University of Technology, virtual)
+                    <span class="badge-invited">Dr Miora Andriantsaralaza (Chalmers University of Technology, Invited speaker, Virtual)</span>
                     <span class="talk-title">Title: Exploring the Atmospheres of Evolved Stars: A Closer Look at Mira</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">10:45 - 11:00<br>(12’+3’)</td>
                 <td>
-                    Dr Tahina Princy Ranaivomanana (in-person)
+                    Dr Tahina Princy Ranaivomanana (In-person)
                     <span class="talk-title">Title: Machine learning approaches to stellar variability in the time-domain era</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">11:00 - 11:15<br>(12’+3’)</td>
                 <td>
-                    Mr Alphonse Randriamanampisoa (in-person)
+                    Mr Alphonse Randriamanampisoa (In-person)
                     <span class="talk-title">Title: Modelling the Optical Polarized Emission of the AR Scorpii White Dwarf Pulsar Using the Rotating Vector Model</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">11:15 - 11:30<br>(12’+3’)</td>
                 <td>
-                    Mr Ranto Ny Aina ANDRIAMANANA (in-person)
+                    Mr Ranto Ny Aina ANDRIAMANANA (In-person)
                     <span class="talk-title">Title: Constraining Cosmological Parameters using Fast Radio Burst data</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">11:30 - 11:45<br>(12’+3’)</td>
                 <td>
-                    Mr Elysé Velome (in-person)
+                    Mr Elysé Velome (In-person)
                     <span class="talk-title">Title: Density profile of galaxies</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">11:45 - 12:00<br>(12’+3’)</td>
                 <td>
-                    Miss Onintsoa Rakotondranisa (in-person)
+                    Miss Onintsoa Rakotondranisa (In-person)
                     <span class="talk-title">Title: Data-driven cosmographic constraints from localised fast radio bursts</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">12:00 - 12:15<br>(12’+3’)</td>
                 <td>
-                    Miss Miora Randrianasy (UWC, in-person)
+                    Miss Miora Randrianasy (UWC, In-person)
                     <span class="talk-title">Title: Anomaly detection in large datasets</span>
                 </td>
             </tr>
             <tr>
                 <td class="time-col">12:15 - 12:30<br>(12’+3’)</td>
                 <td>
-                    Mr Mamy Nirinjanahary (Rhodes University, in-person)
+                    Mr Mamy Nirinjanahary (Rhodes University, In-person)
                     <span class="talk-title">Title: Long-Term Evolution and Forecasting of Aviation-Related Radio Frequency Interference at MeerKAT</span>
                 </td>
             </tr>
-            <tr>
+            <tr class="special-highlight">
                 <td class="time-col">12:30 - 13:00</td>
                 <td>
-                    Closing session: Chair Prof Solohery Randriamampandry<br>
-                    Launch of the Malagasy Network for Women in Astronomy<br>
-                    Summary outcomes from Science &amp; Outreach discussion<br>
-                    Closing remarks and prize giving
+                    <strong>Closing session: Chair Prof Solohery Randriamampandry (In-person)</strong>
+                    <ul class="special-list">
+                        <li>Launch of the Malagasy Network for Women in Astronomy</li>
+                        <li>Summary outcomes from Science &amp; Outreach discussion</li>
+                        <li>Closing remarks and prize giving</li>
+                    </ul>
                 </td>
             </tr>
             <tr class="break-row">
@@ -554,13 +596,13 @@
             <tr class="session-row">
                 <td colspan="2">10th Session: Chair Prof Solohery Randriamampandry / Dr Zara Randriamanakoto</td>
             </tr>
-            <tr>
+            <tr class="special-highlight">
                 <td class="time-col">14:30 - 16:00</td>
-                <td>Public Talk</td>
+                <td><strong style="color: #154360;">Public Talk (In-person)</strong></td>
             </tr>
-            <tr>
+            <tr class="special-highlight">
                 <td class="time-col">18:00 -</td>
-                <td>Stargazing at the Esplanade Ankatso</td>
+                <td><strong style="color: #154360;">Stargazing at the Esplanade Ankatso (In-person)</strong></td>
             </tr>
         </table>
     </div>
